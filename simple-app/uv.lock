@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.13"
+
+[manifest]
+members = [
+    "packaged-app",
+    "simple-app",
+]
+
+[[package]]
+name = "packaged-app"
+version = "0.1.0"
+source = { editable = "packaged-app" }
+
+[[package]]
+name = "simple-app"
+version = "0.1.0"
+source = { virtual = "." }
